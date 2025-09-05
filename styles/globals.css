@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next { height: 100%; }
+body {
+  @apply bg-neutral-950 text-neutral-100 font-mono;
+  background-image: url('/weave.svg'), url('/stars.svg'), theme('backgroundImage.cosmic');
+  background-repeat: repeat, repeat, no-repeat;
+  background-size: auto, auto, cover;
+  background-attachment: fixed;
+}
+
+.glyph { letter-spacing: .02em; text-shadow: 0 0 8px rgba(236,72,153,.2); }
+.card { @apply border border-neutral-800/70 bg-neutral-900/40 backdrop-blur rounded-2xl; box-shadow: 0 10px 50px rgba(147,51,234,.05), inset 0 1px 0 rgba(255,255,255,.02); }
